@@ -1,0 +1,43 @@
+01) b
+02) b
+03) b
+04) c
+05) b
+06) a
+07) a
+08) c
+09) b
+10) b
+11) b
+12) c
+13) b
+14) c
+15) c
+16) a
+17) b
+18) c
+19) b
+20) c
+
+-----------
+Section B  |
+-----------
+
+B1) This returns Tech -> 1050.
+
+B2) title -> Cook Smart
+
+    payment_mode	number_of_sales
+    UPI	                4
+    Card	            3
+    unknown	            2
+    Cash	            1
+
+B3) Student averages: [74.67, 66.67, 89.00, 43.67]
+Row indices with average ≥ 70: [0, 2] (zero-based)
+Updated first-column scores: [61, 50, 95, 38]
+Highest marks in each subject: [90, 92, 90]
+
+B4) in code
+B5) in code
+B6) in code
